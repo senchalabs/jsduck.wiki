@@ -63,6 +63,6 @@ $foo: rgb(255, 0, 0);        // color
 $foo: hsla(80%, 0, 0, 0.5);  // color
 ```
 
-Note that SCSS variables need to be associated with JavaScript classes through placing *@class* doc-comment at the top of the file.
+Note that SCSS variables need to be associated with JavaScript classes through placing `@class` doc-comment at the top of the file.
 
 **NB!** SCSS support in JSDuck is still experimental and subject to change.
