@@ -90,7 +90,7 @@ All following headings must be `<h2>` or below. The `<h2>` headings will be used
 
 The following is just recommendation, not a strict requirement.
 
-Use the `###...` style markup for headings instead of the underlined headings, as you need to use that style anyway if you want `<h3>` headings and beyond, plus it's harder for somebody who doesn't know Markdown syntax by hart, to tell the difference between `<h1>` and `<h2>` heading in the underlined markup. And just add the `#` chars at the beginning of line, don't repeat them at the end - keep it DRY.
+Use the `###...` style markup for headings instead of the underlined headings, as you need to use that style anyway if you want `<h3>` headings and beyond, plus it's harder for somebody who doesn't know Markdown syntax by heart, to tell the difference between `<h1>` and `<h2>` heading in the underlined markup. And just add the `#` chars at the beginning of line, don't repeat them at the end - keep it DRY.
 
 Leave a blank line between the heading and text that follows - it will keep the markup more readable when one doesn't have editor with Markdown syntax highlighting.
 
