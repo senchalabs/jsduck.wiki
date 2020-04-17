@@ -1,0 +1,2 @@
+#What is Evidence Central?
+Evidence is defined as a group of data that offers and indication or a sign that something is or not true. Evidence Central is an interactive webapp that allows users to get access to a collection of evidences in the forms of articles and videos of various topics regarding the Book of Mormon Scriptures and it is designed to help learners engage in the word of God more fully.
