@@ -85,7 +85,7 @@ But this is not as convenient. Plus the square-bracket syntax allows specifying 
 /**
  * Joins array of strings into one.
  * @param {String[]} pieces The list of strings to concatenate.
- * @param {Array} [glue=", "] Separator to inject between strings.
+ * @param {String} [glue=", "] Separator to inject between strings.
  */
 function implode(pieces, glue) {
     glue = glue || ", ";
